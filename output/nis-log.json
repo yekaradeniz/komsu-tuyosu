@@ -1,16 +1,14 @@
 {
   "launchDate": "2026-08-24",
   "lastPost": {
-    "date": "2026-11-30",
-    "verseId": "nt-120",
-    "photoId": "pexels-19502488",
-    "postId": "h7v8e8rWsz0",
+    "date": "2026-12-01",
+    "verseId": "nt-121",
+    "photoId": "pexels-28990697",
+    "postId": null,
     "type": "reel",
-    "carousel": false,
-    "youtubeUrl": "https://www.youtube.com/shorts/h7v8e8rWsz0"
+    "carousel": false
   },
   "recentPhotos": [
-    "pexels-18831517",
     "pexels-34364041",
     "pexels-9411399",
     "pexels-35015128",
@@ -23,7 +21,8 @@
     "pexels-7691946",
     "pexels-35740661",
     "pexels-36159020",
-    "pexels-19502488"
+    "pexels-19502488",
+    "pexels-28990697"
   ],
   "postedVerseIds": [
     "nt-001",
@@ -145,7 +144,8 @@
     "nt-117",
     "nt-118",
     "nt-119",
-    "nt-120"
+    "nt-120",
+    "nt-121"
   ],
   "usedVideoIds": [
     "pexels-25252204",
@@ -332,9 +332,13 @@
     "pexels-19502488",
     "pexels-29587763",
     "pexels-29191227",
-    "pexels-7169782"
+    "pexels-7169782",
+    "pexels-28990697",
+    "pexels-36651471",
+    "pexels-9888679",
+    "pexels-36575613"
   ],
-  "audioIndex": 4,
+  "audioIndex": 5,
   "lastSuccessfulPostId": "h7v8e8rWsz0",
   "cooldownUntil": null
 }
