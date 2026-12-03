@@ -4,9 +4,10 @@
     "date": "2026-12-03",
     "verseId": "nt-122",
     "photoId": "pexels-34213432",
-    "postId": null,
+    "postId": "6zVNxtzBw84",
     "type": "reel",
-    "carousel": false
+    "carousel": false,
+    "youtubeUrl": "https://www.youtube.com/shorts/6zVNxtzBw84"
   },
   "recentPhotos": [
     "pexels-9411399",
@@ -344,6 +345,6 @@
     "pexels-36019255"
   ],
   "audioIndex": 6,
-  "lastSuccessfulPostId": "AvmL5hLZYw8",
+  "lastSuccessfulPostId": "6zVNxtzBw84",
   "cooldownUntil": null
 }
